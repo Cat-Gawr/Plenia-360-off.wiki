@@ -1,4 +1,6 @@
-![Screenshot 2025-05-01 112657](https://github.com/user-attachments/assets/d0a10604-ae5b-45ce-b144-0b3ef3e99f71)
+
+![Screenshot 2025-04-26 110759](https://github.com/user-attachments/assets/c74b4757-95e7-430e-afaa-8c1baacb480a)
 
 
-onestamente era una merda 
+
+non sapevo che mettere
